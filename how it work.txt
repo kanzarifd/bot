@@ -1,0 +1,5 @@
+ذا يعني:
+- وقت تحب تشغّل النظام، تفتح PowerShell داخل C:\Users\fedy2\prenotami-bot.
+- تشغّل الأمر: 
+
+node .\scheduler.js

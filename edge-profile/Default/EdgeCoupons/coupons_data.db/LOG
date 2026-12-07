@@ -1,0 +1,6 @@
+2026/11/17-16:32:55.799 68c Reusing MANIFEST C:\Users\fedy2\prenotami-bot\edge-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/11/17-16:32:55.800 68c Recovering log #4
+2026/11/17-16:32:55.801 68c Reusing old log C:\Users\fedy2\prenotami-bot\edge-profile\Default\EdgeCoupons/coupons_data.db/000004.log 
+2026/11/17-16:32:55.832 85c Level-0 table #8: started
+2026/11/17-16:32:55.837 85c Level-0 table #8: 683444 bytes OK
+2026/11/17-16:32:55.839 85c Delete type=0 #4

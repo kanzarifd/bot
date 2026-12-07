@@ -1,0 +1,177 @@
+PS C:\Users\fedy2\prenotami-bot> node .\scheduler.js            
+Prenot@mi daily scheduler started.
+Timezone: Europe/Rome                                                                                                                                 
+Browser preparation: 23:59:50
+Booking page opening: 00:00:00
+Session closing: 00:15:00
+Next session: 09/11/2026, 23:59:50 CET
+Starting Prenot@mi session...
+◇ injected env (2) from .env
+Starting Prenot@mi assistant...
+Assistant error: browserType.launchPersistentContext: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\fedy2\prenotami-bot\chrome-profile --remote-debugging-pipe about:blank
+  - <launched> pid=16616
+  - [pid=16616][out] Opening in existing browser session.
+  - [pid=16616] <gracefully close start>
+  - [pid=16616] <kill>
+  - [pid=16616] <will force kill>
+  - [pid=16616] <process did exit: exitCode=0, signal=null>
+  - [pid=16616] starting temporary directories cleanup
+  - [pid=16616] finished temporary directories cleanup
+  - [pid=16616] <gracefully close end>
+
+    at async main (C:\Users\fedy2\prenotami-bot\open-booking.js:186:21) {
+  log: [
+    '  - <launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\\Users\\fedy2\\prenotami-bot\\chrome-profile --remote-debugging-pipe about:blank',
+    '  - <launched> pid=16616',
+    '  - [pid=16616][out] Opening in existing browser session.',
+    '  - [pid=16616] <gracefully close start>',
+    '  - [pid=16616] <kill>',
+    '  - [pid=16616] <will force kill>',
+    '  - [pid=16616] <process did exit: exitCode=0, signal=null>',
+    '  - [pid=16616] starting temporary directories cleanup',
+    '  - [pid=16616] finished temporary directories cleanup',
+    '  - [pid=16616] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+Session ended. Exit code: 1
+Scheduling the next daily session...
+Next session: 09/11/2026, 23:59:50 CET
+Starting Prenot@mi session...
+◇ injected env (2) from .env
+Starting Prenot@mi assistant...
+Assistant error: browserType.launchPersistentContext: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\fedy2\prenotami-bot\chrome-profile --remote-debugging-pipe about:blank
+  - <launched> pid=7784
+  - [pid=7784][out] Opening in existing browser session.
+  - [pid=7784] <gracefully close start>
+  - [pid=7784] <kill>
+  - [pid=7784] <will force kill>
+  - [pid=7784] <process did exit: exitCode=0, signal=null>
+  - [pid=7784] starting temporary directories cleanup
+  - [pid=7784] finished temporary directories cleanup
+  - [pid=7784] <gracefully close end>
+
+    at async main (C:\Users\fedy2\prenotami-bot\open-booking.js:186:21) {
+  log: [
+    '  - <launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\\Users\\fedy2\\prenotami-bot\\chrome-profile --remote-debugging-pipe about:blank',
+    '  - <launched> pid=7784',
+    '  - [pid=7784][out] Opening in existing browser session.',
+    '  - [pid=7784] <gracefully close start>',
+    '  - [pid=7784] <kill>',
+    '  - [pid=7784] <will force kill>',
+    '  - [pid=7784] <process did exit: exitCode=0, signal=null>',
+    '  - [pid=7784] starting temporary directories cleanup',
+    '  - [pid=7784] finished temporary directories cleanup',
+    '  - [pid=7784] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+Session ended. Exit code: 1
+Scheduling the next daily session...
+Next session: 09/11/2026, 23:59:50 CET
+Starting Prenot@mi session...
+◇ injected env (2) from .env
+Starting Prenot@mi assistant...
+Assistant error: browserType.launchPersistentContext: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\fedy2\prenotami-bot\chrome-profile --remote-debugging-pipe about:blank
+  - <launched> pid=18164
+  - [pid=18164][out] Opening in existing browser session.
+  - [pid=18164] <gracefully close start>
+  - [pid=18164] <kill>
+  - [pid=18164] <will force kill>
+  - [pid=18164] <process did exit: exitCode=0, signal=null>
+  - [pid=18164] starting temporary directories cleanup
+  - [pid=18164] finished temporary directories cleanup
+  - [pid=18164] <gracefully close end>
+
+    at async main (C:\Users\fedy2\prenotami-bot\open-booking.js:186:21) {
+  log: [
+    '  - <launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\\Users\\fedy2\\prenotami-bot\\chrome-profile --remote-debugging-pipe about:blank',
+    '  - <launched> pid=18164',
+    '  - [pid=18164][out] Opening in existing browser session.',
+    '  - [pid=18164] <gracefully close start>',
+    '  - [pid=18164] <kill>',
+    '  - [pid=18164] <will force kill>',
+    '  - [pid=18164] <process did exit: exitCode=0, signal=null>',
+    '  - [pid=18164] starting temporary directories cleanup',
+    '  - [pid=18164] finished temporary directories cleanup',
+    '  - [pid=18164] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+Session ended. Exit code: 1
+Scheduling the next daily session...
+Next session: 09/11/2026, 23:59:50 CET
+Starting Prenot@mi session...
+◇ injected env (2) from .env
+Starting Prenot@mi assistant...
+Assistant error: browserType.launchPersistentContext: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\fedy2\prenotami-bot\chrome-profile --remote-debugging-pipe about:blank
+  - <launched> pid=13152
+  - [pid=13152][out] Opening in existing browser session.
+  - [pid=13152] <gracefully close start>
+  - [pid=13152] <kill>
+  - [pid=13152] <will force kill>
+  - [pid=13152] <process did exit: exitCode=0, signal=null>
+  - [pid=13152] starting temporary directories cleanup
+  - [pid=13152] finished temporary directories cleanup
+  - [pid=13152] <gracefully close end>
+
+    at async main (C:\Users\fedy2\prenotami-bot\open-booking.js:186:21) {
+  log: [
+    '  - <launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\\Users\\fedy2\\prenotami-bot\\chrome-profile --remote-debugging-pipe about:blank',
+    '  - <launched> pid=13152',
+    '  - [pid=13152][out] Opening in existing browser session.',
+    '  - [pid=13152] <gracefully close start>',
+    '  - [pid=13152] <kill>',
+    '  - [pid=13152] <will force kill>',
+    '  - [pid=13152] <process did exit: exitCode=0, signal=null>',
+    '  - [pid=13152] starting temporary directories cleanup',
+    '  - [pid=13152] finished temporary directories cleanup',
+    '  - [pid=13152] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+Session ended. Exit code: 1
+Scheduling the next daily session...
+Next session: 09/11/2026, 23:59:50 CET
+Starting Prenot@mi session...
+◇ injected env (2) from .env
+Starting Prenot@mi assistant...
+Assistant error: browserType.launchPersistentContext: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\fedy2\prenotami-bot\chrome-profile --remote-debugging-pipe about:blank
+  - <launched> pid=13484
+  - [pid=13484][out] Opening in existing browser session.
+  - [pid=13484] <gracefully close start>
+  - [pid=13484] <kill>
+  - [pid=13484] <will force kill>
+  - [pid=13484] <process did exit: exitCode=0, signal=null>
+  - [pid=13484] starting temporary directories cleanup
+  - [pid=13484] finished temporary directories cleanup
+  - [pid=13484] <gracefully close end>
+
+    at async main (C:\Users\fedy2\prenotami-bot\open-booking.js:186:21) {
+  log: [
+    '  - <launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,AvoidCorsURLLoaderRestartOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\\Users\\fedy2\\prenotami-bot\\chrome-profile --remote-debugging-pipe about:blank',
+    '  - <launched> pid=13484',
+    '  - [pid=13484][out] Opening in existing browser session.',
+    '  - [pid=13484] <gracefully close start>',
+    '  - [pid=13484] <kill>',
+    '  - [pid=13484] <will force kill>',
+    '  - [pid=13484] <process did exit: exitCode=0, signal=null>',
+    '  - [pid=13484] starting temporary directories cleanup',
+    '  - [pid=13484] finished temporary directories cleanup',
+    '  - [pid=13484] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+Session ended. Exit code: 1
+Scheduling the next daily session...
+Next session: 10/11/2026, 23:59:50 CET

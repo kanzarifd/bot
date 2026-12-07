@@ -1,0 +1,5 @@
+2026/11/17-16:30:56.708 2864 Creating DB C:\Users\fedy2\prenotami-bot\edge-profile\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/11/17-16:30:56.770 2864 Reusing MANIFEST C:\Users\fedy2\prenotami-bot\edge-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/11/17-16:30:57.202 2318 Level-0 table #5: started
+2026/11/17-16:30:57.206 2318 Level-0 table #5: 683273 bytes OK
+2026/11/17-16:30:57.211 2318 Delete type=0 #3

@@ -1,0 +1,22 @@
+2026-11-17 15:30:52.286: [INFO] CurrentProfilePath: C:\Users\fedy2\prenotami-bot\edge-profile\Default
+2026-11-17 15:30:52.286: [INFO] Profiles total count: 1
+2026-11-17 15:30:52.286: [INFO] Profile: name=Profile 1 path=C:\Users\fedy2\prenotami-bot\edge-profile\Default lastActive=null
+2026-11-17 15:30:52.286: [INFO] LastUsedProfileDir: C:\Users\fedy2\prenotami-bot\edge-profile\Default
+2026-11-17 15:30:52.286: [INFO] VisibilityChanged: 0
+2026-11-17 15:30:52.367: [INFO] OnDoneLoading sync enabled: 0
+2026-11-17 15:30:52.367: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-17 15:30:52.367: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-17 15:30:52.367: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 15:32:44.023: [INFO] VisibilityChanged: 1
+2026-11-17 15:32:46.329: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 15:32:52.001: [INFO] CurrentProfilePath: C:\Users\fedy2\prenotami-bot\edge-profile\Default
+2026-11-17 15:32:52.001: [INFO] Profiles total count: 1
+2026-11-17 15:32:52.001: [INFO] Profile: name=Personal path=C:\Users\fedy2\prenotami-bot\edge-profile\Default lastActive=2026-11-17T15:32:39.364Z
+2026-11-17 15:32:52.001: [INFO] LastUsedProfileDir: C:\Users\fedy2\prenotami-bot\edge-profile\Default
+2026-11-17 15:32:52.002: [INFO] MostRecentlyActiveProfile: name=Personal path=C:\Users\fedy2\prenotami-bot\edge-profile\Default lastActive=2026-11-17T15:32:39.364Z
+2026-11-17 15:32:52.002: [INFO] VisibilityChanged: 0
+2026-11-17 15:32:52.079: [INFO] OnDoneLoading sync enabled: 0
+2026-11-17 15:32:52.079: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-17 15:32:52.079: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-17 15:32:52.079: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 15:33:21.568: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
